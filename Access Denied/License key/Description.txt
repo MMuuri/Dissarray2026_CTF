@@ -1,0 +1,23 @@
+Name: Access Denied
+Desciption:
+A binary has been recovered from a compromised
+workstation. When executed it simply prints:
+ 
+  "Access Denied."
+ 
+No input. No prompts. Just a wall.
+ 
+Intelligence suggests the binary is hiding a
+flag behind a broken function that never
+returns the right value. Patch
+it and recover the flag.
+
+Write up:
+
+Open with Ghidra. Go to 00101171. Use patch instruction to change MOV EAX,0x0 to MOV EAX,0x1.
+
+Hint:
+Find the function that returns 0.
+Change that return value to 1.
+
+DISA{r3v3rs3_th3_fl4g_w1th_GH1DRA}

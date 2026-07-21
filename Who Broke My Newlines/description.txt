@@ -1,0 +1,20 @@
+name: "Who Broke My Newlines?"
+
+Description: 
+Who needs images when you have terminals?
+
+Unfortunately, someone absolutely destroyed the formatting.
+
+
+Write up:
+
+Convert the literal \n sequences into actual newline characters.
+sed 's/\\n/\n/g' ascii.txt > fixed.txt
+
+The recovered content is ASCII art, so line wrapping can distort the image.
+View the file with wrapping disabled:
+less -S fixed.txt
+
+or open in nano and press:
+
+Alt + $

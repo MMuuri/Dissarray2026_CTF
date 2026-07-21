@@ -1,0 +1,19 @@
+Name: Keyboard Warrior
+Desciption: I was trying to send this message to my friend, but something went horribly wrong with my keyboard...
+
+fods{lrunpstf_ösupiyd_str_vtuåyp_ypp}
+
+Special characters like:
+{ } _
+
+mean exactly what they look like. Assume nordic layout.
+
+flag format: DISA{...}
+
+Hint: Maybe the message wasn't encrypted. Perhaps it was typed incorrectly.
+
+write up:
+
+Reconstruct the message by interpreting each character as the result of physical key press by shifting one the left physically on the keyboard.
+
+FLAG: DISA{keyboard_layouts_are_crypto_too}

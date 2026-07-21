@@ -1,0 +1,12 @@
+Name: Backup Portal
+Description:
+We discovered an internal backup portal used by the IT department.
+
+One of the archived files may contain sensitive information, but access to the important data seems protected.
+
+
+passwords.txt can be found with devtools with network on the response tab.
+zip2john downloads/secret.zip > zip.hash
+john --wordlist=files/passwords.txt zip.hash
+
+DISA{weak_password}

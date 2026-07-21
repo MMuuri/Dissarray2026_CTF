@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal Backup Portal</title>
+</head>
+<body>
+    <h1>Backup System</h1>
+
+    <p>Download the latest archive:</p>
+
+    <a href="/downloads/secret.zip">secret.zip</a>
+
+<script>
+async function warmCache() {
+    await fetch("/files", {
+        headers: {
+            "X-Internal-Request": "backup-check"
+        }
+    });
+}
+
+warmCache();
+</script>
+
+
+</body>
+</html>

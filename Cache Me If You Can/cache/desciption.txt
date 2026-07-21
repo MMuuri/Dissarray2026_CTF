@@ -1,0 +1,13 @@
+Name: Cache Me If You Can
+Category: Web
+Description:
+Our developers built a high-performance system to speed up responses.
+
+The best part? Everything is secure!
+
+Although it does feel off how requests are handled.
+
+Write up:
+flag can be obtained with http://*IP*:5000/flag?admin=true
+
+DISA{cache_poisoning_101}

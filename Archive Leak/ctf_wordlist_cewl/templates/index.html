@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Archive</title>
+</head>
+<body>
+
+<h1>University Archive Portal</h1>
+
+<p>
+Welcome to the university archive system.
+Physics chemistry mathematics engineering science.
+Newton Einstein Curie Tesla Turing Galileo.
+Gravity motion mechanics energy radiation algorithms.
+</p>
+
+<p>
+This archive contains research papers, faculty notes,
+scientific journals, and historical documents.
+</p>
+
+<a href="/physics.html">Physics</a><br>
+<a href="/chemistry.html">Chemistry</a><br>
+<a href="/faculty.html">Faculty</a><br>
+<a href="/library.html">Library</a><br>
+
+<script>
+fetch("/static/flag.zip")
+  .then(r => r.text())
+  .then(data => {
+      console.log("DEBUG:", data);
+  });
+</script>
+
+</body>
+</html>

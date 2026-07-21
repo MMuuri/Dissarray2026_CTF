@@ -1,0 +1,21 @@
+Name: University Archive Leak
+Description:
+We recovered an internal university archive containing course material, faculty pages, and research documents.
+
+Somewhere in the archive is a password used to protect sensitive data.
+
+A good crawler can reveal more than careful reading.
+
+Write up:
+Instead of manually reading every page, use CEWL to generate a wordlist from the archive:
+
+cewl -d 2 index.html -w wordlist.txt
+
+Then use the generated wordlist to crack the hash with John:
+
+zip2john flag.zip > zip.hash
+john zip.hash --wordlist=wordlist.txt
+
+The recovered flag is:
+
+DISA{cewl_found_the_truth}

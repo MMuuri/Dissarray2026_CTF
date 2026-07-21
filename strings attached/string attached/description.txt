@@ -1,0 +1,12 @@
+HUOM! tähän tarvitaan GDB:tä!
+Name: Strings Attached
+Description: A secure authentication system protects a hidden flag.
+
+Write up:
+(gdb) break strcmp@plt
+run
+*test password*
+x/s $rsi
+*prints out decrypted password*
+
+Flag: DISA{plaintext_in_memory}

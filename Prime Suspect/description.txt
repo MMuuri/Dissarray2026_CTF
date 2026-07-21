@@ -1,0 +1,29 @@
+Name: Prime Suspect
+Description:
+A legacy device uses Diffie–Hellman to negotiate encryption keys.
+
+An intercepted handshake revealed the following public parameters:
+
+Recover the shared secret.
+
+p = 8089
+A = 1228
+g = 823
+B = 6820
+
+The engineers insist the secret key was never transmitted.
+
+
+Write up:
+
+The prime p = 8089 is tiny, only 8089 possible values for
+the secret exponent. We can brute force the discrete logarithm
+by trying every value from 1 to p:
+
+for i in range(1, 8090):
+    if (823 ** i) % 8089 == 1228:
+        print((6820 ** i) % 8089)
+
+This finds that a = 7170, and the shared secret is 7999.
+
+Flag: DISA{7999}

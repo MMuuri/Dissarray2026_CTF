@@ -1,0 +1,8 @@
+Name: My Cat Walked On The Keyboard
+Description:
+A damaged image was recovered, but it refuses to open properly.
+
+Write up:
+PNG file has an invalid header.
+Players must restore correct PNG signature:
+89 50 4E 47 0D 0A 1A 0A

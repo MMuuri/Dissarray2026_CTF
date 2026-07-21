@@ -1,0 +1,25 @@
+Name: Bit Flipper
+ 
+Description:
+
+Your profile is stored in a cookie protected with AES encryption.
+
+Find a way to modify your privileges and access the panel.
+
+Write-up:
+The app encrypts a profile cookie using AES-128-CBC with a fixed plaintext structure:
+ 
+  Block 1 (bytes  0-15): "username=AAAAAAA"
+  Block 2 (bytes 16-31): ";isadmin=0;end=1"
+  Block 3 (bytes 32-47): PKCS7 padding
+ 
+Attack script:
+  import base64
+  cookie = "<paste cookie here>"
+  raw = bytearray(base64.b64decode(cookie))
+  raw[25] ^= ord('0') ^ ord('1')
+  print(base64.b64encode(raw).decode())
+ 
+Replace the profile cookie in the browser with the output, refresh and the flag is revealed.
+ 
+FLAG: DISA{cbc_b1t_fl1p_m4st3r}
